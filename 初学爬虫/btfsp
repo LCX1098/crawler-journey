@@ -1,0 +1,6 @@
+from selenium.webdriver import Chrome
+web=Chrome()
+url = 'https://www.baidu.com'
+web.get(url)
+input('请在浏览器中登录完成后，按回车键继续')
+

@@ -1,0 +1,10 @@
+import requests
+
+url="https://fanyi.baidu.com/sug"
+hehe = {
+    "kw":input("请输入一个单词")
+}
+
+resp=requests.post(url,data=hehe)
+
+print(resp.json())

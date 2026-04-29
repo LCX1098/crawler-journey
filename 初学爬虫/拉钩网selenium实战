@@ -1,0 +1,10 @@
+from selenium.webdriver import  Chrome
+from selenium.webdriver.chrome.options import Options
+
+
+
+web=Chrome()
+
+web.get("https://movie.douban.com/chart")
+web.find_element_by_xpath('//*[@id="db-nav-movie"]/div[2]/div/ul/li[6]/a')
+input()
